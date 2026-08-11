@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hola, soy Lucas Cortés Medina 👋
 
-<!--
-**lucaspaolocm-droid/lucaspaolocm-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero Civil Industrial enfocado en **Análisis de Datos y Business Intelligence**. Me interesa transformar datos en decisiones: desde el modelamiento y la limpieza hasta la visualización y automatización de reportes.
 
-Here are some ideas to get you started:
+📍 Viña del Mar, Chile
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Áreas de trabajo**
+- Análisis y modelamiento de datos para apoyo a la toma de decisiones
+- Dashboards e informes de BI
+- Automatización de procesos y flujos de trabajo con datos
+
+**Stack principal**
+
+| Categoría | Herramientas |
+|---|---|
+| Lenguajes | Python (pandas), SQL |
+| BI / Visualización | Power BI |
+| Ofimática avanzada | Excel avanzado, VBA |
+| Automatización / IA | n8n, Claude, Claude Code |
+
+**Actualmente**
+- Ampliando proyectos de análisis de datos y BI en este perfil
+- Explorando automatización de flujos de trabajo con IA (n8n + Claude)
+
+---
+<sub>Perfil en construcción — pronto más proyectos públicos.</sub>
